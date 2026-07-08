@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c \"print\\('fallback'\\)\")",
+      "PowerShell($data = Get-Content \"C:\\\\Users\\\\bhawa\\\\.claude\\\\projects\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\tool-results\\\\toolu_018BMrcXq4hF5vAZbtcoLiUE.json\" -Raw | ConvertFrom-Json; $text = $data[0].text; $text.Substring\\(0, [Math]::Min\\(20000, $text.Length\\)\\))",
+      "PowerShell($data = Get-Content \"C:\\\\Users\\\\bhawa\\\\.claude\\\\projects\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\tool-results\\\\toolu_018BMrcXq4hF5vAZbtcoLiUE.json\" -Raw | ConvertFrom-Json; $text = $data[0].text; $text.Substring\\(20000, [Math]::Min\\(18000, $text.Length - 20000\\)\\))",
+      "mcp__visualize__show_widget",
+      "Bash(python -c \"import reportlab; print\\('reportlab', reportlab.Version\\)\")",
+      "Bash(python -m pip install reportlab --quiet)",
+      "PowerShell(python --version; \\(Get-Command python\\).Source; python -m pip --version)",
+      "PowerShell($candidates = @\\(\"$env:LOCALAPPDATA\\\\Programs\\\\Python\", \"C:\\\\Python312\", \"C:\\\\Python313\", \"C:\\\\Python311\", \"$env:ProgramFiles\\\\Python312\", \"$env:ProgramFiles\\\\Python313\", \"$env:ProgramFiles\\\\Python311\"\\); foreach \\($c in $candidates\\) { if \\(Test-Path $c\\) { Get-ChildItem $c -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName } }; try { py -0p } catch { \"py launcher not found\" })",
+      "PowerShell(py -3.13 -m pip install reportlab --quiet --disable-pip-version-check)",
+      "PowerShell(py -3.13 -c \"import reportlab; print\\('reportlab', reportlab.Version\\)\")",
+      "PowerShell(py -3.13 \"C:\\\\Users\\\\bhawa\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\scratchpad\\\\make_onepager_pdf.py\")",
+      "PowerShell(docker --version)",
+      "PowerShell(docker info --format \"{{.ServerVersion}}\")",
+      "PowerShell($paths = @\\(\"$env:ProgramFiles\\\\Docker\\\\Docker\\\\resources\\\\bin\\\\docker.exe\", \"$env:LOCALAPPDATA\\\\Docker\\\\wsl\", \"$env:ProgramFiles\\\\Docker\"\\); foreach \\($p in $paths\\) { \"$p : $\\(Test-Path $p\\)\" }; Get-Command podman -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source)",
+      "PowerShell(py -3.13 -m pip install --quiet --disable-pip-version-check fastapi uvicorn httpx pyyaml cryptography redis)",
+      "PowerShell(py -3.13 -c \"import fastapi, uvicorn, httpx, yaml, cryptography, redis; print\\('deps OK'\\)\")",
+      "PowerShell($r = Invoke-RestMethod \"https://api.github.com/repos/PRANAVJARANDE/SANJEEVANI_Code_With_Cisco\"; \"default branch: $\\($r.default_branch\\)  |  created: $\\($r.created_at\\)  |  pushed: $\\($r.pushed_at\\)\"; $tree = Invoke-RestMethod \"https://api.github.com/repos/PRANAVJARANDE/SANJEEVANI_Code_With_Cisco/git/trees/$\\($r.default_branch\\)?recursive=1\"; \"files in remote:\"; $tree.tree | Where-Object { $_.type -eq 'blob' } | Select-Object -ExpandProperty path)",
+      "PowerShell(git ls-remote https://github.com/PRANAVJARANDE/SANJEEVANI_Code_With_Cisco.git 2>&1)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(\"---\")",
+      "PowerShell(\"=== local sanjeevani files ===\")",
+      "PowerShell(\"=== is local a git repo? ===\")",
+      "PowerShell(cd \"D:\\\\CISCO Hackathon\\\\sanjeevani\"; $c = Get-Content docker-compose.yml -Raw; $c = $c -replace 'CC_PUBKEY_URL: \"http://control-center:9000/pubkey\"', \"CC_PUBKEY_URL: `\"http://control-center:9000/pubkey`\"`n      MANAGER_TOKEN: `\"`${MANAGER_TOKEN:-sanjeevani-manager-demo-key}`\"\"; Set-Content docker-compose.yml $c -Encoding utf8 -NoNewline; \\(Select-String -Path docker-compose.yml -Pattern \"MANAGER_TOKEN\"\\).Count)",
+      "PowerShell(Get-ChildItem \"D:\\\\CISCO Hackathon\\\\SANJEEVANI_Code_With_Cisco\\\\pod-agent\" -Recurse -File -Name | Select-Object -First 40; \"=== line counts ===\"; Get-ChildItem \"D:\\\\CISCO Hackathon\\\\SANJEEVANI_Code_With_Cisco\\\\pod-agent\\\\services\" -File | ForEach-Object { \"$\\($_.Name\\): $\\(\\(Get-Content $_.FullName | Measure-Object -Line\\).Lines\\) lines\" })",
+      "PowerShell(node --version 2>&1)",
+      "PowerShell(npm --version 2>&1)",
+      "PowerShell(cd \"D:\\\\CISCO Hackathon\\\\SANJEEVANI_Code_With_Cisco\"; foreach \\($d in @\\(\"cloud-api\",\"link-node\",\"pod-agent\"\\)\\) { Push-Location $d; npm install --omit=dev --silent --no-audit --no-fund 2>&1 | Select-Object -Last 1; Pop-Location }; \"installs done\")",
+      "PowerShell(py -3.13 \"C:\\\\Users\\\\bhawa\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\scratchpad\\\\node_integration_test.py\")",
+      "PowerShell(py -3.13 \"C:\\\\Users\\\\bhawa\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\scratchpad\\\\node_integration_test.py\" 2>&1)",
+      "PowerShell($src = \"C:\\\\Users\\\\bhawa\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\scratchpad\\\\node_integration_test.py\"; $dst = \"D:\\\\CISCO Hackathon\\\\SANJEEVANI_Code_With_Cisco\\\\integrations\\\\integration_test.py\"; \\(Get-Content $src -Raw\\) -replace [regex]::Escape\\('ROOT = r\"D:\\\\CISCO Hackathon\\\\SANJEEVANI_Code_With_Cisco\"'\\), 'ROOT = os.path.dirname\\(os.path.dirname\\(os.path.abspath\\(__file__\\)\\)\\)' | Set-Content $dst -Encoding utf8; py -3.13 -m py_compile $dst; if \\($?\\) { \"integration_test.py added and compiles\" })",
+      "PowerShell(py -3.13 \"C:\\\\Users\\\\bhawa\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--CISCO-Hackathon\\\\50b648f3-6146-461e-a161-028c8685b0a2\\\\scratchpad\\\\cc_test.py\")",
+      "Bash(rm -rf \"/d/CISCO Hackathon/.claude/launch.json\")",
+      "Bash(rmdir \"/d/CISCO Hackathon/.claude\")"
+    ]
+  }
+}
